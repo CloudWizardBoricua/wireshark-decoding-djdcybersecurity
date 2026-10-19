@@ -1,11 +1,19 @@
 # wireshark-decoding-djdcybersecurity
 
+[![Status: clean-room rebuild](https://img.shields.io/badge/status-clean--room%20rebuild-orange)](https://github.com/CloudWizardBoricua) [![Course: CYBS-3123](https://img.shields.io/badge/course-CYBS-3123-1f6feb)](https://github.com/CloudWizardBoricua) [![Language: Bash](https://img.shields.io/badge/language-Bash-6f42c1)](https://github.com/CloudWizardBoricua)
+
+> [!WARNING]
+> 🚧 This is a clean-room rebuild. The original Git history, tags, encrypted workflows, and implementation behavior were not recovered.
+
+> [!NOTE]
+> ✅ Confirmed facts come from preserved archive paths and fixtures. ⚠️ Purpose, contracts, and examples marked as inferred must be validated during rebuilding.
+
 ## Project overview
 
 **Course:** Linux / Unix Systems (CYBS 3123)  
 **Recovery status:** Clean-room rebuild skeleton  
 **Generated:** 2026-10-18  
-**Primary profile:** To be determined during rebuild
+**Primary profile:** Bash / POSIX shell
 
 ### What this project is
 
@@ -44,8 +52,47 @@ Before writing implementation code, define these outcomes in project-specific la
 The following paths are present as placeholders or supporting documentation:
 
 - `.gitignore`
+- `tests/structure_test.sh`
 
 Use this inventory as a starting point, not as proof that the old behavior has been recovered.
+
+## Input and output contract
+
+| Stage | Contract |
+|---|---|
+| Input | Sanitized packet-capture fixture and filter |
+| Processing | Filter and decode selected fields |
+| Output | Evidence report with no private traffic |
+
+The contract is a proposed rebuild boundary. Update it when a real implementation and fixtures establish behavior.
+
+## Project flow
+
+```mermaid
+flowchart LR
+    Capture[Sanitized capture] --> Filter[Display/filter rules]
+    Filter --> Decode[Decode fields]
+    Decode --> Evidence[Evidence report]
+```
+
+## Terminal illustration
+
+```console
+$ ./decode_capture.sh fixtures/sample.pcap
+CAPTURE: sanitized fixture
+FINDINGS: documented after filter review
+```
+
+The terminal block is an illustrative, deterministic example for the proposed contract; it does not claim that the placeholder code already produces this output.
+
+## Testing and linting
+
+```console
+bash tests/structure_test.sh
+# Optional: shellcheck *.sh when ShellCheck is installed
+```
+
+Tests should remain offline by default. Network, model, packet-capture, account-management, and media-player integrations belong behind explicit adapters and fixtures.
 
 ## Suggested architecture
 
@@ -77,7 +124,10 @@ Keep the first implementation small, then separate responsibilities as behavior 
 
 ## Local setup
 
-Document the language runtime and installation steps once the first implementation is chosen.
+```bash
+chmod +x "tests/structure_test.sh"
+bash "tests/structure_test.sh"
+```
 
 Add exact dependency installation commands here once they are verified. Do not commit a virtual environment, API key, personal transcript, packet capture, or generated media collection.
 
