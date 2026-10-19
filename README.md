@@ -35,7 +35,7 @@ The archive itself remains untouched. The implementation contents were not copie
 - Generated environments, package caches, binaries, media, captures, and secret-prone files were omitted.
 - `ORIGINAL_STRUCTURE.txt` records the meaningful paths found in the source archive.
 - `.gitignore` excludes common local environments, caches, build output, and secrets.
-- No active GitHub Actions workflow is present in this skeleton.
+- `.github/workflows/ci.yml` runs Bash syntax and offline structure checks on pull requests to `main`, pushes to `main`, and manual dispatch.
 
 ## Intended outcomes
 
@@ -88,9 +88,14 @@ The terminal block is an illustrative, deterministic example for the proposed co
 ## Testing and linting
 
 ```console
+bash -n tests/structure_test.sh
 bash tests/structure_test.sh
 # Optional: shellcheck *.sh when ShellCheck is installed
 ```
+
+GitHub Actions runs these checks on Ubuntu 24.04 with a read-only token, no persisted checkout credentials, a five-minute timeout, and SHA-pinned actions.
+
+These checks validate the preserved capture inventory. Binary captures were intentionally omitted; CI does not analyze packets or validate decoding behavior.
 
 Tests should remain offline by default. Network, model, packet-capture, account-management, and media-player integrations belong behind explicit adapters and fixtures.
 
@@ -133,13 +138,13 @@ Add exact dependency installation commands here once they are verified. Do not c
 
 ## Development workflow
 
-1. Create a short issue or task describing one behavior.
+1. Create a short issue or task describing one behavior and a topic branch for the change.
 2. Implement the smallest testable change.
 3. Run the local test and lint commands.
 4. Review the diff for secrets, accidental data, and generated files.
 5. Commit with a focused message.
-6. Push to `main` only after the local checks pass.
-7. Re-enable GitHub Actions only when the workflow has a real trigger, jobs, permissions, and tests.
+6. Push the topic branch and open a pull request targeting `main`.
+7. Review the change and merge after the CI checks pass.
 
 ## Validation checklist
 
