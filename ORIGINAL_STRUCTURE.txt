@@ -1,0 +1,16 @@
+ORIGINAL PROJECT STRUCTURE
+==========================
+
+Source archive: C:\Users\kinge\Documents\Daren Digital Archive\01_Academic_and_Research\Coursework\Software Development Course Work\CYBS 3123 Introduction To Unix Systems\Linux Projects\wireshark-decoding-djdcybersecurity-main.zip
+Course: Linux / Unix Systems
+Generated: 2026-10-18
+
+This is a structure-only inventory. Original implementation contents were not copied.
+
+Meaningful paths found in the archive:
+- 3-way-handshake.pcap
+- dns.cap
+- http.cap
+- icmp.pcap
+- README.md
+Omitted binary/generated artifacts: 4
