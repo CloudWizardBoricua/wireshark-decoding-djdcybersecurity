@@ -1,41 +1,9 @@
 # wireshark-decoding-djdcybersecurity
 
-[![Status: clean-room rebuild](https://img.shields.io/badge/status-clean--room%20rebuild-orange)](https://github.com/CloudWizardBoricua) [![Course: CYBS-3123](https://img.shields.io/badge/course-CYBS-3123-1f6feb)](https://github.com/CloudWizardBoricua) [![Language: Bash](https://img.shields.io/badge/language-Bash-6f42c1)](https://github.com/CloudWizardBoricua)
 
-> [!WARNING]
-> 🚧 This is a clean-room rebuild. The original Git history, tags, encrypted workflows, and implementation behavior were not recovered.
-
-> [!NOTE]
-> ✅ Confirmed facts come from preserved archive paths and fixtures. ⚠️ Purpose, contracts, and examples marked as inferred must be validated during rebuilding.
 
 ## Project overview
 
-**Course:** Linux / Unix Systems (CYBS 3123)  
-**Recovery status:** Clean-room rebuild skeleton  
-**Generated:** 2026-10-18  
-**Primary profile:** Bash / POSIX shell
-
-### What this project is
-
-A packet-capture/analysis exercise for decoding and documenting network traffic.
-
-The repository was reconstructed after the original GitHub account was deleted. This README is intentionally detailed, but it distinguishes evidence from assumptions: the project focus above is inferred from the archived repository name and preserved paths, not from the lost implementation history.
-
-### Recovery source
-
-The original archive was:
-
-`C:\Users\kinge\Documents\Daren Digital Archive\01_Academic_and_Research\Coursework\Software Development Course Work\CYBS 3123 Introduction To Unix Systems\Linux Projects\wireshark-decoding-djdcybersecurity-main.zip`
-
-The archive itself remains untouched. The implementation contents were not copied into this repository. Placeholder files preserve useful names and layout so the project can be rebuilt deliberately.
-
-## Current repository state
-
-- The first commit is a clean rebuild baseline, not a recovered implementation.
-- Generated environments, package caches, binaries, media, captures, and secret-prone files were omitted.
-- `ORIGINAL_STRUCTURE.txt` records the meaningful paths found in the source archive.
-- `.gitignore` excludes common local environments, caches, build output, and secrets.
-- `.github/workflows/ci.yml` runs Bash syntax and offline structure checks on pull requests to `main`, pushes to `main`, and manual dispatch.
 
 ## Intended outcomes
 
