@@ -2,28 +2,6 @@
 
 
 
-## Project overview
-
-
-## Intended outcomes
-
-Before writing implementation code, define these outcomes in project-specific language:
-
-1. Describe the user or operator who runs the project.
-2. State the input, the transformation or decision, and the expected output.
-3. Define success cases, invalid input behavior, and failure recovery.
-4. Identify what must be deterministic and what may depend on an external service.
-5. Decide whether this is a teaching exercise, a reusable tool, or a production candidate.
-
-## Preserved layout
-
-The following paths are present as placeholders or supporting documentation:
-
-- `.gitignore`
-- `tests/structure_test.sh`
-
-Use this inventory as a starting point, not as proof that the old behavior has been recovered.
-
 ## Input and output contract
 
 | Stage | Contract |
